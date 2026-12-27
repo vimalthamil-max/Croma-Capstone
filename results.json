@@ -1,0 +1,81 @@
+
+{
+  "rows": {
+    "received": 174175,
+    "kept": 138066,
+    "rejected": 36109
+  },
+  "rejected_by_reason": {
+    "HEADER_MISMATCH": 22134,
+    "MISSING_KEY": 311,
+    "TEST_ORDER": 320,
+    "BAD_DATE": 707,
+    "BAD_MONEY": 223,
+    "BAD_QTY": 150,
+    "DUPLICATE": 12264
+  },
+  "by_source": {
+    "web": {
+      "received": 50526,
+      "kept": 48982,
+      "net_revenue_inr": 934135705,
+      "orders": 35130,
+      "discount_rate_pct": 4.9,
+      "net_per_order_inr": 26591,
+      "active_weeks": 5,
+      "net_per_active_week_inr": 186827141
+    },
+    "app": {
+      "received": 81190,
+      "kept": 69261,
+      "net_revenue_inr": 971464975,
+      "orders": 49506,
+      "discount_rate_pct": 11.9,
+      "net_per_order_inr": 19623,
+      "active_weeks": 6,
+      "net_per_active_week_inr": 161910829
+    },
+    "mkt": {
+      "received": 42459,
+      "kept": 19823,
+      "net_revenue_inr": 524052699,
+      "orders": 14104,
+      "discount_rate_pct": 7.9,
+      "net_per_order_inr": 37156,
+      "active_weeks": 3,
+      "net_per_active_week_inr": 174684233
+    }
+  },
+  "app_resend": {
+    "rows": 9809,
+    "net_inr": 136102723
+  },
+  "alias_whatif": {
+    "mkt_extra_kept_rows": 21576,
+    "mkt_extra_net_inr": 582894923
+  },
+  "join_check": {
+    "kept_rows": 138066,
+    "joined_active_only": 138066,
+    "joined_all_product_rows": 143287
+  },
+  "net_by_category_inr": {
+    "Accessories": 23261123,
+    "Audio": 72833539,
+    "Home appliances": 389471611,
+    "Kitchen appliances": 90431679,
+    "Laptops": 659439222,
+    "Mobiles": 449125088,
+    "Televisions": 635850791,
+    "Wearables": 109240326
+  },
+  "claims": {
+    "marketing": "rejected",
+    "merchandising": "rejected",
+    "finance": "cannot_tell"
+  },
+  "ai_audit": {
+     "claims_checked": 8,
+     "claims_failed": 5
+  }
+}
